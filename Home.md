@@ -1,1 +1,1 @@
-Welcome to the LUCCA wiki!
+![LUCCA](https://ibb.co/gAu507)
