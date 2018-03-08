@@ -1,1 +1,6 @@
-<a href="https://imgbb.com/"><img src="https://image.ibb.co/kHputS/5700e983_aa30_459f_a7bb_89acbc68f367.png" alt="5700e983_aa30_459f_a7bb_89acbc68f367" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/cbdZSn/b97fd861_c65e_4a35_8dda_5f05f3a4eec3.png" alt="b97fd861_c65e_4a35_8dda_5f05f3a4eec3" border="0"></a>
+
+### What is LUCCA?
+
+***
+
