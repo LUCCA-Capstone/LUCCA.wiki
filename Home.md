@@ -1,1 +1,1 @@
-![LUCCA](https://ibb.co/gAu507)
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/kHputS/5700e983_aa30_459f_a7bb_89acbc68f367.png" alt="5700e983_aa30_459f_a7bb_89acbc68f367" border="0"></a>
