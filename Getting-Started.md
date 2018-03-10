@@ -22,7 +22,7 @@ remote_port= <remote_port>
 ```
 ***
 ### Starting LUCCA
-Inside the root directory of LUCCA run the coomand `npm start`.
+Inside the root directory of LUCCA run the comand `npm start`.
 
 <MORE NEEDS TO BE ADDED ABOUT RUNNING LUCCA>
 
