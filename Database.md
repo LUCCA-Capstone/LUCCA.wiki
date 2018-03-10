@@ -2,7 +2,6 @@
 ***
 <a href="https://ibb.co/cyymcn"><img src="https://preview.ibb.co/jQVciS/full.png" alt="full" border="0"></a>
 ###   Database UML Diagram - click image to view full size
-***
 
 ***
 PK = Primary Key 
