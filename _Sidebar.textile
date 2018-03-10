@@ -1,4 +1,4 @@
 * "Home":https://github.com/LUCCA-Capstone/LUCCA/wiki
 * "Getting Started":https://github.com/LUCCA-Capstone/LUCCA/wiki/Getting-Started
 * "How to use":https://github.com/LUCCA-Capstone/LUCCA/wiki/How-to-use
-* "Database":https://github.com/LUCCA-Capstone/LUCCA/wiki/Database
+* "Database Schema":https://github.com/LUCCA-Capstone/LUCCA/wiki/Database
