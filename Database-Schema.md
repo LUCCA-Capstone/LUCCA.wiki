@@ -20,7 +20,7 @@ The user table will store all information on any user that has registered for th
 | PK | badge | String | Not Null |  User's badge # |
 |  | first | String | Not Null | User's first name |
 |  | last | String | Not Null | User's last name |
-|  | email | String | Not Null | User's email |
+|  | email | String | Not Null, Unique | User's email |
 |  | phone | String | Not Null | User's phone # |
 |  | signature | String | Not Null | User's signature for liability form | 
 |  | ecSignature | String | Default Null | Optional parent/guardian signature |
