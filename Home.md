@@ -1,5 +1,6 @@
 <a href="https://imgbb.com/"><img src="https://image.ibb.co/cbdZSn/b97fd861_c65e_4a35_8dda_5f05f3a4eec3.png" alt="b97fd861_c65e_4a35_8dda_5f05f3a4eec3" border="0"></a>
 ### What is LUCCA?
 ***
-Kickass
+LUCCA is a Lab Usage Controller for Centralized Administration. LUCCA is designed to make administrative task simple and easy when working with lab equipment and users. By combining a user friendly web application and a robust api using nodejs and express, administrators can spend more time performing lab operations and less time micro managing users and machines. LUCCA's web application gives the power to administrators to perform day-to-day administrative task for their lab. Anything from granting users access to machines to looking at the last time a user used a machine, LUCCA has it. The best part about LUCCA's web application is the usability and extensive logging content. This guarantees that administrators will have no problem navigating the LUCCA web app and gaining insightful information about the stations and their users. The api provided by LUCCA allows machines to be plug and play. LUCCA's _api_ takes the load off of administrators when having to deal with users logging on and off of machines, adding machines into the LUCCA system and keeping an up to date status of stations and their status. 
 
+Using LUCCA is a solution for any lab in need of a centralized tool for providing a clean and simple way for administrators to control their lab.
