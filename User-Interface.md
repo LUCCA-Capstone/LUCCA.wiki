@@ -21,7 +21,7 @@ The user management page list all the current users that have registered through
 
 
 ## Station Management Page
-
+The station management page includes a table of all the current stations on the network that are communicating with the LUCCA server. You can filter stations that are online and offline by clicking the "Filter Stations" dropdown and selecting desired choice. Users will not be able to use stations that are marked offline. From this page you are able to change the station name, description, and whether the station is online. Once you have made your changes do not forget to click "Update" for that station to ensure your changes are saved. To delete a station from the list click "Delete". A deleted station which is still sending a heartbeat to the server should reappear in the list and be marked offline. If a station is being used by someone it will display the users information for that station in the list (Full name and badge ID).
 
 ## Events Log Page
 The events log page shows a log of all the events that happen within the application sorted by date. These events fall into one of the following five "event classes": user traffic, privilege, administration, station, internal error. The events log page table also has an entity column, the context of the entity column depends on the event class and is as follows for each event class respectively: user badge ID, modified user badge ID, admin responsible badge ID, station ID, error location (function name or whatever is relevant). Each event will also have a message associated with it providing more detail about the event as well as a date on which that event was created. To filter by specific event classes click the "Filter by event" dropdown and select the event class to filter by.
