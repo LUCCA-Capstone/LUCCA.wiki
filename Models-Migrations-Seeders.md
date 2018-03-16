@@ -8,10 +8,10 @@ Below you will find information on, and how to use, sequelize models, migrations
 
 A single sequelize model, in the most basic of terms, is the schema definition for a single table in the database, with the exception of the index.js model which is used to create the connection needed between the LUCCA software and the database itself.
 
-The most simplest way to create a new model is to use the command: 
+The best way to create a new model is to run the command: 
 
-* sequelize model:generate --name (name of table) --attributes "(attribute name):(attribute value), (attribute name):(attribute value),..."
-   * example: sequelize model:generate --name person --attributes "first:string, last:string"
+* `sequelize model:generate --name (name of table) --attributes "(attribute name):(attribute value), (attribute name):(attribute value),...`
+   * example: `LUCCA>sequelize model:generate --name person --attributes "first:string, last:string`
 
 After running this command two new files will be created.  The first is the new model and the second is a migration file (We'll get to these later).  Below is an example of the newly created person model:
 
@@ -119,8 +119,8 @@ to reset the migration.
 
 Seeder files are useful for quickly populating data into the database.  To quickly create a seeder file you can run the command:
 
-* sequelize seed:generate --name (seed file name)
-   * example: sequelize seed:generate --name add-person 
+* `sequelize seed:generate --name (seed file name)`
+   * example: `LUCCA>sequelize seed:generate --name add-person` 
 
 This command will populate a file that looks like this:
 ```
