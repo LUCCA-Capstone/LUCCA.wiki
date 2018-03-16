@@ -1,7 +1,7 @@
 * "Home":https://github.com/LUCCA-Capstone/LUCCA/wiki
 * "Getting Started":https://github.com/LUCCA-Capstone/LUCCA/wiki/Getting-Started
+* "User Interface":https://github.com/LUCCA-Capstone/LUCCA/wiki/User-Interface
 * "How to use":https://github.com/LUCCA-Capstone/LUCCA/wiki/How-to-use
 * "Database Schema":https://github.com/LUCCA-Capstone/LUCCA/wiki/Database-Schema
 * "Database Methods":https://github.com/LUCCA-Capstone/LUCCA/wiki/Database-Methods
 * "Models | Migrations | Seeders":https://github.com/LUCCA-Capstone/LUCCA/wiki/Models-Migrations-Seeders
-* "User Interface":https://github.com/LUCCA-Capstone/LUCCA/wiki/User-Interface
