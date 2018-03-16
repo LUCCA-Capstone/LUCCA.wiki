@@ -13,7 +13,7 @@ If you plan to use the predefined [sequelize](http://docs.sequelizejs.com/): [Mo
 ### Setting up Postgres database
 Locate the `lucca.conf` and find the `[Database]` section, edit the following with the appropriate information for your `postgres` database setup.
 ```
-user = <user>
+username = <user>
 password = <password>
 database = <database_test>
 host = <host>
