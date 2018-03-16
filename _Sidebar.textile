@@ -5,3 +5,4 @@
 * "Database Schema":https://github.com/LUCCA-Capstone/LUCCA/wiki/Database-Schema
 * "Database Methods":https://github.com/LUCCA-Capstone/LUCCA/wiki/Database-Methods
 * "Models | Migrations | Seeders":https://github.com/LUCCA-Capstone/LUCCA/wiki/Models-Migrations-Seeders
+* "LUCCA's Record Keeping":https://github.com/LUCCA-Capstone/LUCCA/wiki/LUCCA's-Record-Keeping
