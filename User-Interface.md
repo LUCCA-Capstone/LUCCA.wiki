@@ -24,7 +24,7 @@ The user management page list all the current users that have registered through
 
 
 ## Events Log Page
-
+The events log page shows a log of all the events that happen within the application sorted by date. These events fall into one of the following five "event classes": user traffic, privilege, administration, station, internal error. The events log page table also has an entity column, the context of the entity column depends on the event class and is as follows for each event class respectively: user badge ID, modified user badge ID, admin responsible badge ID, station ID, error location (function name or whatever is relevant). Each event will also have a message associated with it providing more detail about the event as well as a date on which that event was created. To filter by specific event classes click the "Filter by event" dropdown and select the event class to filter by.
 
 ## Admin Registration Page
 At this page you will be able to register a new admin. This page is only accessible when an existing admin has logged in. You will need to make sure the user your are registering has already a user account created through the user registration page. You will need to provide the users email address, and have them input their desired password. Once this is done click "Sign Up". Clicking this will log out the currently logged in admin, and redirect you to the admin login page where you or the newly created admin can log in again.
