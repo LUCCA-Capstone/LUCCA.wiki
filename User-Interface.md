@@ -1,4 +1,5 @@
 ## Badge-in page
+![image](https://user-images.githubusercontent.com/11580217/37503894-468a930a-2898-11e8-9068-00b954f670ea.png)
 When you start up the application and navigate to the website, this is going to be the first page that you are greeted with. The purpose of this page is so that users of the lab have a way of "logging" into and out of the lab. Logging into the lab allows you to be able to go use various stations in the lab (if you are trained to use those stations). This whole process occurs when you are a registered member of the lab. If you are not a registered member of the lab and you try to badge-in then you will be redirected to the user registration page.
 
 ## User Registration Page
