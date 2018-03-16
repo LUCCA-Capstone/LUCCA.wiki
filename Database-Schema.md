@@ -1,6 +1,6 @@
 
 ***
-![image](https://user-images.githubusercontent.com/11580217/37501298-ee61d150-288a-11e8-8752-5513a17277c5.png)
+<a href="https://user-images.githubusercontent.com/11580217/37501298-ee61d150-288a-11e8-8752-5513a17277c5.png"><img src="https://user-images.githubusercontent.com/11580217/37501298-ee61d150-288a-11e8-8752-5513a17277c5.png" alt="full" border="0"></a>
 ###   Database UML Diagram - click image to view full size
 
 ***
