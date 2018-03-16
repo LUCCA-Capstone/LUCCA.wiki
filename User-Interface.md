@@ -16,3 +16,18 @@ Once you are logged into the system as an admin you will notice that the navigat
 
 ## User Management Page
 The user management page list all the current users that have registered through the user registration page. At the top of the user management page there is a search form which you can use to filter users by. The search form includes being able to filter users by: name, badge, registration date, status (all, user, manager, status), and by stations (users that have privilege to use a particular station). Once you are done entering and selecting information you would like to filter by, click "Search" and the users that match that criteria will be displayed. To clear your search click "Clear". If you would like to get more detailed information about a particular user in the list click the "Edit" button associated with that particular user in the list and you will be redirected to that users page.
+
+## Individual User Management Page
+
+
+## Station Management Page
+
+
+## Events Log Page
+
+
+## Admin Registration Page
+At this page you will be able to register a new admin. This page is only accessible when an existing admin has logged in. You will need to make sure the user your are registering has already a user account created through the user registration page. You will need to provide the users email address, and have them input their desired password. Once this is done click "Sign Up". Clicking this will log out the currently logged in admin, and redirect you to the admin login page where you or the newly created admin can log in again.
+
+## Admin Reset Page
+This page will allow you to reset your admin password or another admin's password. This page will require you to provide the admin's email that you wish to reset and then enter the newly desired password to change to. Click "Reset password" once you are satisfied with the chosen password. You will be logged out of the account and redirected to the admin login page.
