@@ -7,9 +7,12 @@ This page includes a user liability form that the user should go over. In this r
 ## Admin Login Page
 This is the page where an administrator will log in from. Logging in will start a session so make sure to log out once you are done. Once you have seeded the database a default admin is created which you can use to initially log in as. On a successful login you should be redirected back to the badge-in page The email and password are as follows. 
 ```
-Email: admin@admin.com
-Password: imtheboss
+   Email:  admin@admin.com
+Password:  imtheboss
 ```
 
 ## Admin Navigation Bar
+Once you are logged into the system as an admin you will notice that the navigation bar has changed. Next to the badge-in link there should be a dropdown for various pages related to administrator critical activities, and a log out button (do not forget to log out!)
 
+## User Management Page
+The user management page list all the current users that have registered through the user registration page. At the top of the user management page there is a search form which you can use to filter users by. The search form includes being able to filter users by: name, badge, registration date, status (all, user, manager, status), and by stations (users that have privilege to use a particular station). Once you are done entering and selecting information you would like to filter by, click "Search" and the users that match that criteria will be displayed. To clear your search click "Clear". If you would like to get more detailed information about a particular user in the list click the "Edit" button associated with that particular user in the list and you will be redirected to that users page.
